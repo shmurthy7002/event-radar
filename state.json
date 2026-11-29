@@ -476,7 +476,7 @@
         "neighborhood": "North Beach",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -488,7 +488,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-0UF93R51Yz3GW22": {
       "emailed_at": null,
@@ -644,7 +644,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -656,7 +656,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-0kOrONyoiK4tRXm": {
       "emailed_at": null,
@@ -672,7 +672,7 @@
         "neighborhood": "Lower Haight",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -684,7 +684,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-0klsvOzTBqkAFKN": {
       "emailed_at": null,
@@ -745,6 +745,34 @@
       },
       "first_seen_at": "2026-11-12T01:45:26.622004+00:00",
       "last_seen_at": "2026-11-13T00:50:20.242817+00:00"
+    },
+    "evt-0symhGx2N7U2zFV": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "Berkeley",
+        "description": "Ever wanted to make your own game? Now you can in an evening.\nWhat is StoneLeap? StoneLeap (stoneleap.com) is a new AI-powered game editor that just launched its open beta this month. Describe what you want to build, and AI helps you create it, from 3D worlds to game logic. When you're done, publish your game and share it instantly with a link or QR code. Anyone can play it right in their browser, on a phone or laptop. Be among the first to build on it.\nWhat to expect:\n\ud83c\udfae Quick StoneLeap demo to get you started\n\ud83c\udfb2 A theme revealed on the night\n\u26a1 90-minute build in teams of 2\u20134 (come solo, we'll match you)\n\ud83d\udcf1 Publish your game, share it by QR code, and play everyone else's\n\ud83c\udfc6 Vote on your favorites, with prizes for the top teams\nNo game dev experience needed: builders, designers, gamers, and total first-timers are all welcome.\nBefore you come (important!)\n1. Download StoneLeap for free: stoneleap.com/download\n2. Bring your laptop + charger\n3. Have an AI subscription ready to connect (Claude, ChatGPT/Codex, etc.)\nSnacks provided. Open to all UC Berkeley students.\nHosted in collaboration with StoneLeap.",
+        "description_status": "content",
+        "end": "2026-12-03T04:00:00+00:00",
+        "id": "evt-0symhGx2N7U2zFV",
+        "latitude": 37.8712141,
+        "longitude": -122.255463,
+        "neighborhood": null,
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "ai"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-03T01:00:00+00:00",
+        "title": "Stoneleap AI - No-code Game Jam",
+        "url": "https://luma.com/3jxaq4vt",
+        "venue": "University of California, Berkeley",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-0x5gtCFjg58iP3G": {
       "emailed_at": null,
@@ -816,7 +844,7 @@
         "neighborhood": "Rincon Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -828,7 +856,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-0zeckb9C1uG9ni1": {
       "emailed_at": "2026-10-29T20:30:03.779449+00:00",
@@ -928,7 +956,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -940,7 +968,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-12RkHZugcHw8UCf": {
       "emailed_at": null,
@@ -1059,8 +1087,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Nomad Global Hub brings together builders, founders, and tech professionals for a night of curated networking and high-impact startup pitches.With a track record of 235+ events across 23 global cities worldwide, we have welcomed over 5,000 attendees and featured 1,200+ startup pitches on our stages.We intentionally keep our meetups intimate because the best partnerships happen in focused, high-quality conversations, not in loud, overcrowded halls.\nWhat to Expect\nLive Tech Startup Pitches: Watch selected early-stage founders present AI & Tech projects followed by sharp audience Q&A.\nHigh-Quality Networking: Connect with a hand-picked audience of founders, investors, engineers, and tech leaders who value substance over small talk.\nGlobal Exposure: Join a community that bridges 23 tech hubs worldwide, providing you with a network that extends far beyond a single city.\nWho Should Join\nFounders & Co-Founders looking for peers, feedback, investors and collaborators.\nTech Professionals & Builders seeking a high-quality community.\nAmbitious Individuals ready to dive into the AI & Startup ecosystem.\nFor Investors\nActive investors and VC partners are welcome to join the event and scout for early-stage talent, meet other investors, and see what teams are building. To access the startup database, please fill out the Investor Application Form and ensure you have purchased a ticket.\nFor Pitching Startups\nSelected startups gain live stage time and visibility within our global network among our database of investors. Purchase a Speaker Ticket to pitch, submit your Pitch Deck and ensure it is accessible for viewers.\nNomad Global Hub | 235+ Events | 23 CitiesNote: To support our venue partner, we kindly encourage every guest to purchase at least one drink at the bar during the event.",
+        "description_status": "content",
         "end": "2026-12-03T05:00:00+00:00",
         "id": "evt-1EbN9eGRP5ADakR",
         "latitude": 37.789918268963824,
@@ -1068,7 +1096,7 @@
         "neighborhood": "Nob Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -1080,7 +1108,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-1F3EURc6Kmk6BTM": {
       "emailed_at": null,
@@ -1268,7 +1296,7 @@
         "neighborhood": "Alamo Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -1280,7 +1308,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-1OflwYlQ1txk19Q": {
       "emailed_at": null,
@@ -1604,7 +1632,7 @@
         "neighborhood": "North Central",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -1616,7 +1644,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-2WdUHCqLE5s06PM": {
       "emailed_at": null,
@@ -1916,7 +1944,7 @@
         "neighborhood": "Evergreen Park",
         "provenance": [
           {
-            "collected_at": "2026-11-27T02:35:30.962837+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -1928,7 +1956,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-27T02:35:37.039811+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-2paIDo0jvvmuIKB": {
       "emailed_at": null,
@@ -2264,7 +2292,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -2276,7 +2304,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-3avwICzcShqBSA7": {
       "emailed_at": null,
@@ -2320,7 +2348,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -2332,7 +2360,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-19T01:35:51.120673+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-3f8tqAGJvKFID44": {
       "emailed_at": null,
@@ -2432,7 +2460,7 @@
         "neighborhood": "Duboce Triangle",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -2444,7 +2472,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-3yHAFplcyC0ilFo": {
       "emailed_at": null,
@@ -2688,7 +2716,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -2700,7 +2728,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-4KQUslMhvvgQbNA": {
       "emailed_at": null,
@@ -2972,7 +3000,7 @@
         "neighborhood": "Duboce Triangle",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -2984,7 +3012,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-17T02:43:38.056079+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-4rtW98QToCIyeN5": {
       "emailed_at": null,
@@ -3013,6 +3041,34 @@
       },
       "first_seen_at": "2026-11-13T00:50:20.242817+00:00",
       "last_seen_at": "2026-11-14T00:35:46.421674+00:00"
+    },
+    "evt-4uPegQ1YAaWi84G": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "San Francisco",
+        "description": null,
+        "description_status": "not_fetched",
+        "end": "2026-12-09T05:00:00+00:00",
+        "id": "evt-4uPegQ1YAaWi84G",
+        "latitude": 37.8016649,
+        "longitude": -122.397348,
+        "neighborhood": "Embarcadero",
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "sf"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-09T02:00:00+00:00",
+        "title": "LangChain Presents: Engineering Persistent Agents",
+        "url": "https://luma.com/213ppkvj",
+        "venue": "Exploratorium",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-4ytxgHASFI5BfDG": {
       "emailed_at": null,
@@ -3133,10 +3189,10 @@
     "evt-56Kynl2HqJvGl6y": {
       "emailed_at": null,
       "event": {
-        "availability": "available",
+        "availability": "waitlist",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Join the FastMCP community at GitHub HQ in San Francisco on Wednesday, December 2 for an evening of talks and conversation. Our speakers build MCP servers and agent tooling every day, and they're bringing what they've learned to share with the room.\nSchedule\n6PM - 6:30PM: Doors open & mingling\n6:30PM - 8:00PM: Talks from our speakers\n8:00PM - 9:00PM: Food, drinks & conversation\nSpeakers include:\nJeremiah Lowin \u2014 Prefect & FastMCP\nNate Nowack \u2014 Prefect & FastMCP\nSydney Runkle \u2014 LangChain\nPamela Fox \u2014 Microsoft\nTalks will cover the FastMCP topics people ask about most: skills over MCP, async and background tasks, auth, Postgres, and MCP apps and images.\nAfter the talks, grab food and drinks and stick around to chat with the speakers and other attendees. Bring the question you've been sitting on. The people who can answer it will be right there with a drink in hand.\nWe're grateful to the team at GitHub for hosting us at their San Francisco HQ.\nAbout GitHub:GitHub is where the world builds software, FastMCP included. Developers and teams use GitHub to write, review, and ship code together, with tools like GitHub Copilot, Actions, and Codespaces built in.\nAbout FastMCP:FastMCP is the fast, Pythonic way to build MCP servers and clients. It's how developers connect AI models to their tools, data, and APIs. FastMCP 1.0 was folded into the official MCP Python SDK, and Prefect maintains the project.",
+        "description_status": "content",
         "end": "2026-12-03T05:00:00+00:00",
         "id": "evt-56Kynl2HqJvGl6y",
         "latitude": 37.7822664,
@@ -3144,11 +3200,11 @@
         "neighborhood": "South Beach",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -3160,7 +3216,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-59E8mBnXxcbbFKz": {
       "emailed_at": null,
@@ -4036,7 +4092,7 @@
         "neighborhood": "Mission Bay",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -4048,7 +4104,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-71sKl0ydDJWUvwY": {
       "emailed_at": null,
@@ -4488,7 +4544,7 @@
         "neighborhood": "Marina District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -4500,7 +4556,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-7lI6jGP6qr2S1Dc": {
       "emailed_at": null,
@@ -4569,16 +4625,16 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
-        "end": "2026-12-03T04:30:00+00:00",
+        "description": "An exclusive meetup for tech leaders and experts building an unfair advantage with AI.\nThe format: An invite-only happy hour built around a few key guidelines and goals.\nThis month's topic: Understanding asymmetric AI: how competitive advantage works in the AI era.\nThe goals:\nConnection: meet a few sharp people, and help others at the event meet each other.\nIdeas: leave with at least one idea you didn't walk in with.\nThe guidelines:\nFirst principles: discuss ideas and share insights from the ground up.\nNon-technical: keep it high level; save the deep tech for other forums.\nNon-transactional: not a place to pitch or sell.\nMutual improvement: come ready to help someone.\nDrinks: cash bar. No food is served, so please grab a snack before.\nSpots are limited and every request is reviewed. Once you're approved, you'll get a link to see who's coming.",
+        "description_status": "content",
+        "end": "2026-12-03T03:30:00+00:00",
         "id": "evt-7n7j4wT881c4rWb",
         "latitude": 37.794161695049326,
         "longitude": -122.39162887396786,
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -4590,7 +4646,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-7r86GrlKQNNcGYu": {
       "emailed_at": null,
@@ -4838,7 +4894,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -4850,7 +4906,35 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
+    },
+    "evt-860nNjWRcdPvKoH": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "San Francisco",
+        "description": null,
+        "description_status": "not_fetched",
+        "end": "2026-12-04T03:00:00+00:00",
+        "id": "evt-860nNjWRcdPvKoH",
+        "latitude": 37.786702,
+        "longitude": -122.400136,
+        "neighborhood": "Yerba Buena",
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "tech"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-04T01:00:00+00:00",
+        "title": "December Orange Whip",
+        "url": "https://luma.com/xwg71p57",
+        "venue": "140 New Montgomery St",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-880IpQRZS058eWv": {
       "emailed_at": null,
@@ -5066,7 +5150,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -5078,7 +5162,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-8UjVUON74SvwDaW": {
       "emailed_at": null,
@@ -5150,7 +5234,7 @@
         "neighborhood": "China Basin",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -5162,7 +5246,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-8j3x6OMkcNcFEcT": {
       "emailed_at": null,
@@ -5318,7 +5402,7 @@
         "neighborhood": "The East Side",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -5330,7 +5414,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-8sHjg1T186HNmz5": {
       "emailed_at": null,
@@ -5430,7 +5514,7 @@
         "neighborhood": "Fort Mason",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -5442,7 +5526,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-8yOfVmaFqL5XSHF": {
       "emailed_at": null,
@@ -5471,6 +5555,34 @@
       },
       "first_seen_at": "2026-11-20T01:35:01.941543+00:00",
       "last_seen_at": "2026-11-21T01:00:23.564468+00:00"
+    },
+    "evt-922MilPqqXGyJCr": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "Santa Clara",
+        "description": null,
+        "description_status": "not_fetched",
+        "end": "2026-12-04T04:00:00+00:00",
+        "id": "evt-922MilPqqXGyJCr",
+        "latitude": 37.451017,
+        "longitude": -121.9210195,
+        "neighborhood": null,
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "tech"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-04T02:30:00+00:00",
+        "title": "DATA STRUCTURES & ALGORITHMS STUDY GROUP",
+        "url": "https://luma.com/inm6wlc3",
+        "venue": "3200 Patrick Henry Dr suite 260",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-92HwIqsVhGIQ9EO": {
       "emailed_at": null,
@@ -5598,7 +5710,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -5610,7 +5722,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-9QOiC4HzGbUMvmH": {
       "emailed_at": null,
@@ -5626,7 +5738,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -5638,7 +5750,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-9UY61IYm7BtL8Gr": {
       "emailed_at": null,
@@ -6293,8 +6405,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "A live 60-minute training where you interrogate your own data \u2014 load, ask, chart \u2014 and leave with an analysis you can put in front of someone else.\nYou have the data. You have had it for months. What you do not have is an analyst, so the file sits there and you keep making the decision by instinct and hoping. The gap between having numbers and understanding them used to be a hire. It is now a conversation.\nIn this session, Arjita Sethi, founder of Build with AI Club, loads a real, messy file and asks it real questions, live. You do the same with yours. Bring the spreadsheet you have been avoiding.\nWhat you will learn:\nGetting a real file in, including the ones with merged cells and a header on row four\nThe questions that produce decisions, versus the questions that produce averages\nBuilding charts someone else can read without you standing next to them explaining\nChecking the answer: how to catch a confident number that is quietly wrong\nSetting up the recurring report once so it runs every month without you\nWhat you will walk away with:\nOne analysis of your own data, done live\nCharts you can put in a deck or send to a partner tomorrow\nA recurring report configured before you leave\nWho this is for: Anyone sitting on a spreadsheet they know contains an answer. Founders looking at revenue, operators looking at usage, managers looking at a team, anyone who has ever exported a report and never opened it. No technical background required.\nJoining virtually? Here's what to expect.\nVirtual seats are an audit pass. You're dropping into a live, in-person session with Arjita at SHACK15 and watching her build in real time. The session is run for the people in the room, so virtual attendees won't be able to ask questions or get hands-on help during the session. Come to watch, take notes and build along at your own pace.\nWant to build with Arjita live and get your questions answered? That's exactly what Build with AI Club is for. This session is a standalone free event and is not part of a paid program. See the full programs: AI for Growth and AI for Ops.\nYour host: Arjita Sethi is the founder of Build with AI Club, creator of the vibe-coded wellness platform Find Shaanti, a Lecturer of Entrepreneurship at San Francisco State University, Advisory Board member at the Nasdaq Entrepreneurial Center, and a Claude Community Ambassador for San Francisco for the non-technical and moms vertical. Every operating decision at Build with AI Club comes out of a weekly report built this way.",
+        "description_status": "content",
         "end": "2026-12-03T03:00:00+00:00",
         "id": "evt-APXxElDPGXpoJBN",
         "latitude": 37.7962299,
@@ -6302,7 +6414,7 @@
         "neighborhood": "Embarcadero",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -6314,7 +6426,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-ARqHPa6dbLhHuss": {
       "emailed_at": null,
@@ -6386,7 +6498,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -6398,7 +6510,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-AUnUwnC0n54PUFO": {
       "emailed_at": null,
@@ -6622,7 +6734,7 @@
         "neighborhood": "China Basin",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -6634,7 +6746,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-AsNxx8rgNOIoh0g": {
       "emailed_at": null,
@@ -6931,8 +7043,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "UXNight is back. And UX is entering a whole new era.\nAI is changing how we design, what we design, and what it means to create great user experiences.\nAs intelligent products and AI agents reshape the digital landscape, UXNight returns to bring designers, researchers, and product leaders together to explore what's next.\nFor our return, Cascade SF is teaming up with Superhuman for an evening exploring how teams across the company design AI-powered products, collaborate across disciplines, and create agentic experiences for everyday users.\nCome for the insights, stay for the connections! Enjoy food and refreshments sponsored by Superhuman, connect with fellow designers and product leaders, and stop by our special Aura Photography Booth for a unique, colorful portrait to capture the evening.\nHow Teams Design AI Tools\nWhat does it take to design AI products when the technology, user expectations, and design practices are all evolving at once?\nHear directly from Superhuman's design and research leaders as they share the challenges they're tackling, the workflows they're developing, and what they're learning along the way.\nFrom designing intuitive AI agents to scaling research and building user trust, we'll explore how different disciplines contribute to creating AI experiences that are useful, approachable, and grounded in real human needs.\nExplore the ideas, challenges, and emerging practices shaping the next era of AI product design.\nFeatured Talks\n\"Designing Agents for the Everyday User\"Phil Vander Broek \u00b7 Head of Design, Superhuman Go\n\"Researchers, Build Your Own Table: Scaling Influence in the Age of AI\"Josh Williams \u00b7 Director of Product Research, Superhuman\n\"Designing for Trust with AI\"April Littrell \u00b7 Senior Content Designer, Growth Design, Superhuman\nWhat We'll Explore\nDesigning intuitive, useful AI agents for everyday users\nHow AI is transforming design and research workflows\nScaling research to keep pace with faster product development\nCollaboration across design, research, product, and leadership\nBuilding trust through transparency, voice, and content design\nFor product designers, UX researchers, content designers, design leaders, and anyone building AI products.\nAnnounced Sessions\n\"Designing Agents for the Everyday User\"\nPhil Vander Broek, Head of Design at Superhuman Go\nAI agents are going mainstream, but many of today's interaction patterns were developed for technical users. How do we make agents intuitive and useful for everyone, from marketers and sales teams to students?\nSuperhuman Go is an AI coworker designed to understand your work and help you get things done wherever you work. Phil Vander Broek will share what his team is learning as they bring agentic experiences to everyday users.\nWhat you'll learn:\nIntroducing the agent mental model: How onboarding helps users understand an AI coworker and gradually discover its capabilities.\nDesigning for control: How users delegate work to agents while staying informed and in charge.\nMaking agents accessible: Approaches to discovering, creating, and using agents without technical expertise.\nBalancing proactivity and autonomy: How to design agents that know when to help and when to stay out of the way.\nYou'll leave with emerging design patterns, practical lessons, and a clearer understanding of the challenges shaping the next generation of agentic experiences.\n\"Researchers, Build Your Own Table: Scaling Influence in the Age of AI\"\nJosh Williams, Director of Product Research at Superhuman\nAI is accelerating product development. But as teams move faster, how can researchers ensure that meaningful insights continue to influence what gets built?\nJosh Williams will share how Superhuman's research team is rethinking its tools, systems, and workflows to increase research's impact across the organization.\nDrawing from real examples, he'll explore how the team is using AI to analyze findings, connect evidence, and make research more accessible and actionable.\nWhat you'll learn:\nBuilding shared research systems: Create infrastructure that makes findings easier to organize, discover, and reuse.\nAccelerating analysis with AI: Use emerging tools to synthesize findings and uncover connections across research.\nMaking insights actionable: Help product teams access evidence and apply it to decisions.\nExpanding research's influence: Develop workflows that give researchers more capacity to connect insights, guide strategy, and support faster-moving teams.\nDiscover how AI can help researchers move beyond delivering findings to building systems that amplify their influence across product development.\n\"Designing for Trust with AI\"\nApril Littrell, Senior Content Designer, Growth Design, Superhuman\nAI's most powerful tools are becoming friendlier and more approachable. Playful interfaces, warm language, and familiar interactions make sharing our emails, documents, and personal information feel increasingly ordinary.\nBut are we earning people's trust, or simply making it easier to overlook their concerns?\nHow do we make AI approachable without making its consequences easier to overlook?\nApril Littrell explores how content design shapes trust across the user journey, from a brand's first impression to onboarding and everyday product interactions.\nUsing familiar industry examples and the public Superhuman website, she'll examine how voice, product framing, and information architecture influence what people understand, expect, and ultimately trust.\nWhat you'll learn:\nDesign for transparency: Communicate what AI can and can't do, including limitations, uncertainty, and how personal data is used.\nBuild trust through content: Use voice, tone, and messaging to make AI approachable without overstating its capabilities.\nAlign promises with experiences: Identify gaps between what your product promises, what people understand, and what it actually delivers.\nLook beyond conversion: Understand why signups and activation don't necessarily indicate lasting trust.\nConversion rates tell us people signed up or started using our product. They don't tell us whether we've built lasting trust, or a house of cards.",
+        "description_status": "content",
         "end": "2026-12-03T05:00:00+00:00",
         "id": "evt-B5aBpMuRH9Oeane",
         "latitude": 37.794685,
@@ -6940,7 +7052,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -6952,7 +7064,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-BA77EBVPTFlG4XU": {
       "emailed_at": null,
@@ -6996,7 +7108,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -7008,7 +7120,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-19T01:35:51.120673+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-BCZTiF8rneDKyWO": {
       "emailed_at": null,
@@ -7428,7 +7540,7 @@
         "neighborhood": "Bernal Heights",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -7440,7 +7552,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-BZHiaW6gFnu8w4E": {
       "emailed_at": null,
@@ -7660,7 +7772,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -7672,7 +7784,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-BojtAIwLjlRGBSV": {
       "emailed_at": null,
@@ -7716,7 +7828,7 @@
         "neighborhood": "Corona Heights",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -7728,7 +7840,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-BuEEVtr27AxIzvZ": {
       "emailed_at": null,
@@ -7744,7 +7856,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -7756,7 +7868,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Bv9ZlRL3FWgnYle": {
       "emailed_at": "2026-11-01T23:18:15.839546+00:00",
@@ -8232,7 +8344,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -8244,7 +8356,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-CihXHuwMiWXzEAQ": {
       "emailed_at": null,
@@ -8425,8 +8537,8 @@
       "event": {
         "availability": "available",
         "city": "Berkeley",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Berkeley StEP Showcase Day, Fall 2026\nBerkeley StEP Showcase Day is the finale of our 10-week incubator. This fall's student founder teams take the stage to pitch the ventures they have built and validated over the semester, in front of a panel of judges and a room of investors, mentors, and fellow students.\nBerkeley StEP is a hands-on incubator that helps early-stage founders go from idea to traction through customer discovery, MVP development, and real-world validation. StEP alumni teams have gone on to make real impact and have collectively raised $22.5M. Alumni include Dispatch Goods, which closed a $7M Series A.\nWhat to expect:\nLive pitches from the Fall 2026 cohort, followed by judge Q&A\n$6K in prizes awarded on stage\nTime to meet the founders, judges, and mentors afterward\nThis cohort is building across [sectors, e.g. AI, biotech, healthtech, climate, edtech, consumer]. Come see what the next generation of Berkeley founders has been working on.\nMeet our judging panel: David Bloom (The House Fund), Bryce Gilleland (Cal Innovation Fund), Carly Anderson (Timescale VC), and Vikram Venkat (Cota Capital).\nThis event is sponsored by our wonderful partners at Swift Ventures and O'Melveny.\nWho should come: Investors and angels, startup operators, mentors and alumni, Berkeley students thinking about starting something, and anyone who likes watching founders pitch.",
+        "description_status": "content",
         "end": "2026-12-03T05:00:00+00:00",
         "id": "evt-Cw29f3CuCCRRa9u",
         "latitude": 37.8722997,
@@ -8434,7 +8546,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -8446,7 +8558,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-CwKMhrADDFiAT0b": {
       "emailed_at": null,
@@ -8582,7 +8694,7 @@
         "neighborhood": "Embarcadero",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -8594,7 +8706,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-DBeLWKupFLRXgaI": {
       "emailed_at": null,
@@ -8689,8 +8801,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "AI demos are easy. Trusting AI with work where mistakes cost real money, real cases, or real customers is harder.\nHigh Proof Discussions is a new event series from Tavrn and Speakeasy. Each one is a candid conversation with people building AI for work where getting it wrong isn't an option.\nFor the first one, we're asking a simple question:\nWhat will it take to trust AI to do real work?\nThe conversation\nVitor Vavolizza, CTO, Tavrn\nSagar Batchu, CEO, Speakeasy\nModerated by Miles Bird, Founder & General Partner, StoryHouse Ventures\nWe'll talk about what makes AI reliable enough to hand real responsibility to: accuracy, observability, security, and keeping humans in the loop. We'll also cover what each team has learned shipping AI into high-stakes workflows, and where the line between \"assist\" and \"do\" sits today.\nSchedule\n6:00 PM: Doors open, open bar & small bites\n6:30 PM - 7:30 PM: Fireside chat, Q&A\n7:30 PM: Networking\nAbout the hostsTavrn uses AI to handle the legwork of getting medical records, bills, and imaging from providers across the U.S., from sending requests to following up and delivering the files. More than 500 organizations use Tavrn, including Sweet James Accident Attorneys, Jacoby & Meyers, and Phoong Law. Tavrn has completed more than 100,000 records requests.\nSpeakeasy lets companies like Moonpay, LaunchDarkly, and PlanetScale govern every agent action inside their organization. The Speakeasy AI Control Plane governs agents through a secure MCP gateway and from inside harnesses like Claude Code, Cursor and Codex. Today, Speakeasy governs over 5 million AI actions every month.\nStoryHouse Ventures backs founders from the Claremont Colleges community, primarily at pre-seed and seed.",
+        "description_status": "content",
         "end": "2026-12-03T04:00:00+00:00",
         "id": "evt-DEPcRE53mCNLTh0",
         "latitude": 37.7791428907564,
@@ -8698,7 +8810,7 @@
         "neighborhood": "China Basin",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -8710,7 +8822,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-DKukj3g6nnd9dbx": {
       "emailed_at": null,
@@ -8810,11 +8922,11 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -8826,7 +8938,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-DSBQcPO1lSIgCn9": {
       "emailed_at": null,
@@ -9172,6 +9284,34 @@
       "first_seen_at": "2026-10-30T19:56:03.842597+00:00",
       "last_seen_at": "2026-10-30T19:56:03.842597+00:00"
     },
+    "evt-E4RvXT17a4u3nAS": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "Oakland",
+        "description": "Experiment with a simple analog video bending and glitch art setup, create your own piece, and learn how to build a rig of your own all in this single-session workshop!\nCircuit bending is the modification and repurposing of (typically defunct) electronics from a perspective that is entirely uninterested in engineering, but is instead concerned with creation, experimentation, and expression. While circuit bending has traditionally focused on musical devices, video bending has become increasingly accessible as \u201cobsolete\u201d \u201990s/oughts video gear can be found affordably or even being discarded.\nThis is a single-session workshop providing an opportunity for hands-on learning; attendees will learn the basics of video bending by diving in and doing: our time in the workshop will focus primarily on letting attendees craft pieces from their own media. So if you\u2019ve ever been curious about analog video, circuit bending, or weird glitchy imagery and how you might incorporate that into your own creative works, then this workshop is for you!\nWhat you'll learn:\nThe basic principles behind circuit bending\nHow to use analog video signals to create glitched video\nHow to create your own piece of glitch art (still or video)\nTechniques for capturing analog glitches for use in a digital world\nWhat you'll need: Nothing! This stuff is all optional:\nAny pieces of media you want to use to create your piece (media will be available for those who don\u2019t have any). Media includes: VHS tapes or DVDs; SD cards (full size) or USB drives containing video files, still images, or animated GIFs.\nNotes on digital media: stills can be played as an automated slideshow if they are all collected in a single folder with no other files. GIFs are also really useful for combining collections of stills into a loop. Ezgif or similar is a great free tool to make .gifs from any media you currently have. Limiting media to HD (1080p) resolution or lower will help ensure compatibility.\nThere are also free camera apps you may want to download in advance if you have a phone that supports them: Blackmagic Camera is great for taking video of CRTs, and Project Indigo is ideal for taking stills.\n~~~~~ ~~~~~\nAlex Perry is a punk creative technologist and circuit bender working under the moniker Get Circuit Bent.\nHe pursued Interdisciplinary Studies at the University of Alabama\u2019s New College, focusing on Creative Composition and Electrical Engineering. He went on to earn a Masters in Technical Communications.\nAfter pursuing circuit bending in earnest during the pandemic, Alex left the deep south for California. In 2023, he became disabled from a series of strokes that left him with significant brain damage. Initially part of the rehab process, art became a vital outlet for exploring and adjusting to the limitations and new frameworks imposed by his disability.\nAlex\u2019s work is best described as \u201ctechno-bricolage.\u201d\u00a0 Utilizing a combination of glitch/video art, sculpture, and circuit bending, he repurposes obsolete/discarded/broken electronics and other ephemera, reframing them as functional, artistic objects.\nAlex lives in Oakland with his creative/life partner Leah, several cats, and an extremely doofy dog. Together, they make up Get Circuit Bent.",
+        "description_status": "content",
+        "end": "2026-11-29T04:00:00+00:00",
+        "id": "evt-E4RvXT17a4u3nAS",
+        "latitude": 37.8019902,
+        "longitude": -122.2743559,
+        "neighborhood": "Downtown Oakland",
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "tech"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-11-29T01:00:00+00:00",
+        "title": "intro to analog video bending\u02d9\u2727\u02d6\u00b0\ud83d\udcfa \u22c6\uff61\u02da",
+        "url": "https://luma.com/frmisgod",
+        "venue": "Museum of Art and Digital Entertainment - (MADE)",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
+    },
     "evt-E6vnokFrzRMCtor": {
       "emailed_at": null,
       "event": {
@@ -9414,7 +9554,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -9426,7 +9566,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Egb3eGyR6fhK9ER": {
       "emailed_at": null,
@@ -9472,7 +9612,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -9484,7 +9624,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-EoDffyOmZIs9lD4": {
       "emailed_at": null,
@@ -9500,7 +9640,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -9512,7 +9652,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-EpmDWgo9W9egFWa": {
       "emailed_at": null,
@@ -9640,7 +9780,7 @@
         "neighborhood": "Downtown North",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -9652,7 +9792,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-F3xH1HrVTzmop2x": {
       "emailed_at": "2026-10-31T23:15:02.471442+00:00",
@@ -9696,7 +9836,7 @@
         "neighborhood": "North Beach",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -9708,7 +9848,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-28T02:25:57.085510+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-F9BOnzwCA4X0GBX": {
       "emailed_at": null,
@@ -9892,7 +10032,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -9904,7 +10044,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-FaNsJlPu0MmCeGz": {
       "emailed_at": null,
@@ -9950,7 +10090,7 @@
         "neighborhood": "University South",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -9962,7 +10102,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-FfRvJr2vZTq4gcO": {
       "emailed_at": "2026-10-29T20:30:03.779449+00:00",
@@ -10094,7 +10234,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -10106,7 +10246,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-FwflNgJECVMPUOv": {
       "emailed_at": null,
@@ -10462,7 +10602,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -10474,7 +10614,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-GHnjVXq1WniZAaE": {
       "emailed_at": null,
@@ -10716,7 +10856,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -10728,7 +10868,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-20T01:35:01.941543+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Gb8EibiB9XqPm4B": {
       "emailed_at": null,
@@ -10984,6 +11124,34 @@
       "first_seen_at": "2026-11-06T00:39:30.564268+00:00",
       "last_seen_at": "2026-11-06T23:53:58.895545+00:00"
     },
+    "evt-GqqfaOrDYuGKRa8": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "Menlo Park",
+        "description": "Join Unicorn Battle in Silicon Valley to get a chance to personally meet top VCs and fundraise.\nWELCOME TO UNICORN BATTLE IN SILICON VALLEY - https://unicorn.events/46059087/ - a global startup pitch contest where famous international VCs and business angels meet extraordinary startups from all over the world.\nSEED - SERIES A.\nINDUSTRY-AGNOSTIC.\nLIMITED TICKETS.\nWHAT TO EXPECT:\nIn this startup pitch event, 7 extraordinary startups will compete for the attention of:\n1. 10 VC funds (a combined AUM of $5B+ of our private network);\n2. Top AI, Robotics, AR, Product experts from MAANG, Tesla, Berkeley;\n3. Managing Partners of corporate funds like KPMG.\nKEY INFORMATION:\nLocation: Silkroad Innovation Hub, 724 Oak Grove Ave, Menlo Park\nDate: December 1, 2026\nTime: 5:00 PM - 8:00 PM (Pacific Time)\nLanguage: English\nWHY ATTEND:\n1. Meet real investors;\n2. See intense live pitches of startups hand-selected by an actual VC;\n3. Network with these judges and guests, and get treated to our hand-picked catering - charcuterie, prawns, sushi, fruits, brioche sandwiches, vegetarian and vegan options, etc.\n4. Immerse yourself in our community -\nThe finalists of our 400+ previous events in 55 countries have raised $1B+ - they are alumni of the YC, Alchemist, NVIDIA Inception, Techstars and more.\nThe judges are invited and personally selected from our private network of 500+ VC funds and 1000+ individual investors, with some holding AUM of $100-800M.\nOur events are regularly held in San Francisco, Menlo Park, Zurich, Lisbon, Limassol. We amassed a community of 150,000 investors, VC lawyers, and other professionals worldwide and 50,000 startups from 125 countries. Some of the events we hosted or co-hosted include those for delegations to TechCrunch and alumni of AlchemistX-partnered acceleration.\nThis event is organized by Network.VC, a venture capital fund with 100+ investments globally, investing in late seed to Series A deep tech, industry-agnostic, primarily focused on US companies. Our most recent investments include a couple of dozen YC alumni companies and startups of the a16z Acceleration.\nAGENDA:\n05:00 PM - 05:45 PM\nRegistration & Networking (food and drinks provided)\n05:45 PM - 06:00 PM\nIntroduction by organizers\n06:00 PM - 07:00 PM\nJudge Introduction & Pitch Competition\n07:00 PM - 08:00 PM\nNetworking Reception (food and drinks provided)\nFOR STARTUPS:\n1. First apply through our website's event page - https://unicorn.events/46059087/, and our team member will let you know if you are approved to pitch. Then, purchase a Startup Pitch ticket here, on our Luma. 2. What we provide:a) Pitch deck checklist, pre-event;b) Pitch & pitch deck consultation by the organizers, Network.VC (pre-event, upon request, 45 mins);c) At the event, 3 mins for pitch + 3 mins for the Q&A;d) Pitch deck shared with all judges and investors present, post-event;e) Post-event, feedback from Network.VC, upon request.f) An official individual banner for you to promote your participation on social media, which we will engage with and repost.g) In the case of winning one of the first 3 places, promotion on our LinkedIn pages in a winner announcement.h) The pitch ticket allows attendance of two people from the startup (e.g., co-founders, or a founder and a team member), with food and drinks included.3. The deadline to apply and get approval is 2 days before the event. We review the applications regularly and will send you the pitch deck checklist as soon as you get approved and purchase the ticket. If time permits, you can request a pre-event pitch deck consultation via Zoom - the slots offered will be between 12 PM and 9 PM Pacific Time.\nAMONG OUR 2021-2023 WINNERS:\n1. Largest:\nSolides ($112M, Warburg Pincus)\nBioSapien ($37.1M, SOSV)\nAccern ($34.8M, Mighty Capital, Fusion Fund)\nHelloBetter ($27M)\nOttopia ($26.5M)\n2. Outstanding stories:\nMicronoma ($17.5M)\n8base ($15.3, Techstars, Alumni Ventures)\nSense Neuro Diagnostics ($14.2M, US Department of Defense, National Science Foundation)\nXandar Kardian ($13.7M)\nPlanetWatch ($11.9M)\nRxLive ($10.5M)\nRemedly ($10.6M, Newchip, StartX)\nXandar Kardian ($13.7M)\nRxLive ($10.5M)\nUpLyft ($10M)\n3. Techstars alumni:\n8base ($15.3, Techstars, Alumni Ventures)\nEnviCore Inc. ($3.1M, Techstars)\nNovaXS Biotech ($1.9M, Techstars)\nAutority ($1.3M, Techstars)\n4. 500 Global alumni:\nUmoja Labs ($1.6M, 500 Global)\nClockster ($1.5M, 500 Global)\nWisear ($1.4M, Techstars, Kima Ventures)\n5. Y Combinator alumni:\nMatidor.com ($1.9M, Y Combinator)\n6. Alchemist alumni:\nSeasony ($3.9M, Alchemist)\nContact us: via@unicorn.events",
+        "description_status": "content",
+        "end": "2026-12-02T04:00:00+00:00",
+        "id": "evt-GqqfaOrDYuGKRa8",
+        "latitude": 37.452273999999996,
+        "longitude": -122.1864449,
+        "neighborhood": "Downtown Menlo Park",
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "tech"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-02T01:00:00+00:00",
+        "title": "Unicorn Battle in Silicon Valley",
+        "url": "https://luma.com/8wd7rfm5",
+        "venue": "724 Oak Grove Ave",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
+    },
     "evt-Gwgpv4qoytwGOnA": {
       "emailed_at": null,
       "event": {
@@ -10998,7 +11166,7 @@
         "neighborhood": "Downtown Berkeley",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -11010,7 +11178,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-GxIldt1JnYEehDR": {
       "emailed_at": null,
@@ -11628,7 +11796,7 @@
         "neighborhood": "India Basin",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -11640,7 +11808,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-19T01:35:51.120673+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-HaAXJh81U1uGL0a": {
       "emailed_at": null,
@@ -11656,7 +11824,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -11668,7 +11836,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-28T02:25:57.085510+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-HaPJ8PfNrD0z8xw": {
       "emailed_at": null,
@@ -11768,7 +11936,7 @@
         "neighborhood": "Bernal Heights",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -11780,7 +11948,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-17T02:43:38.056079+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-HtVGICBCsKMeyJg": {
       "emailed_at": null,
@@ -11880,7 +12048,7 @@
         "neighborhood": "Temescal",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -11892,7 +12060,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-IAhIvDFxPTZ9NiM": {
       "emailed_at": null,
@@ -12020,7 +12188,7 @@
         "neighborhood": "Rincon Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -12032,12 +12200,12 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-IXR5vjpENFuBUhN": {
       "emailed_at": null,
       "event": {
-        "availability": "waitlist",
+        "availability": "available",
         "city": "San Francisco",
         "description": "Silent Reading at Sports Basement Bryant \ud83d\udcda\nBring whatever you\u2019re currently reading and spend an afternoon reading alongside other people.\nRead in the Park has been bringing readers together around the Bay Area since April 2026. There\u2019s no assigned book, no reading list, and nothing you need to prepare.\nWe\u2019ll start by getting settled and spending some quiet time reading together. After that, we\u2019ll move into small-group conversations about what we\u2019re reading, what brought us there, and whatever else comes up naturally.\nWe\u2019ll leave some time at the end to hang out, meet people, and wrap up slowly.\nHere are pictures of the space we'll be reading at:\n\ud83d\udcda What to expect\nArrival + check-inCome in, find a spot, get comfortable, and settle into the space.\nSilent readingWe\u2019ll spend around 90 minutes reading together. Bring a physical book, e-reader, or audiobook, whatever works for you.\nSmall-group conversationsAfter reading, we\u2019ll break into smaller groups for relaxed conversations. You can talk about what you\u2019re reading, books you\u2019ve loved lately, or whatever comes up naturally.\nSocial timeWe\u2019ll leave some time at the end to hang out, meet people, and wrap up slowly.\n\ud83d\udcda About the space\nWe\u2019ll be gathering in the Treeline Community Space at Sports Basement Bryant.\nThe room has a mix of chairs and lounge seating. Seating is available on a first-come basis, so you\u2019re welcome to arrive a little early and find a spot that feels comfortable.\nRestrooms and other amenities are those available within Sports Basement.\nPlease note that this is a Read in the Park community event. It is not organized, sponsored, or affiliated with Sports Basement. We\u2019re simply using one of their free community spaces for the gathering.\nPlease help us leave the room as we found it by cleaning up anything you bring with you.\n\ud83d\udcda What to bring\n\ud83d\udcda Whatever book you\u2019re currently reading\ud83d\udca7 Your own water bottle\ud83c\udf6a Feel free to bring a small snack\ud83e\udde5 Anything else you need to feel comfortable while reading\nWe keep these gatherings simple, much like our outdoor Read in the Park events, so food, drinks, and refreshments will not be provided.\n\ud83d\udcda Registration + bringing a friend\nOne registration is for one person only. If you\u2019re bringing a friend, please send them the event link so they can register for their own spot before coming.\nOur events often have a waitlist, and we plan the number of hosts and conversation moderators based on registrations. Having an accurate headcount helps us make sure everyone gets the experience we planned for.\nIf the event is full, please don\u2019t bring an unregistered guest. And if your plans change, please update your RSVP so we can offer your spot to someone waiting to join.\n\ud83d\udcda\u00a0A note on photos\nWe may take a few photos and short clips for social. By attending you consent to being photographed but if you'd rather not be, just let us know when you arrive and we'll keep you out of frame.\n\ud83d\udcda About Read in the Park\nRead in the Park is a Bay Area community for readers with a little more than reading in common.\nWe bring people together through shared activities in third spaces, making meaningful connection feel easier.\nThis winter, we\u2019re experimenting with bringing our silent reading format into different indoor spaces around the Bay Area.\nCome slow down with us.\nSee you there! \ud83d\udcdaRead in the Park team",
         "description_status": "content",
@@ -12048,7 +12216,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -12060,7 +12228,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-IcEgPHBzNvrbbtQ": {
       "emailed_at": null,
@@ -12160,11 +12328,11 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -12176,7 +12344,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-IrxVQjh2F4KN0UR": {
       "emailed_at": null,
@@ -12336,7 +12504,7 @@
         "neighborhood": "China Basin",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -12348,7 +12516,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-J8abzNSPURIPYbm": {
       "emailed_at": null,
@@ -12476,7 +12644,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -12488,7 +12656,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-JY1jkSFKXwYmoWf": {
       "emailed_at": null,
@@ -12792,7 +12960,7 @@
         "neighborhood": "Russian Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -12804,7 +12972,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-K9vVlBZJC47L8uu": {
       "emailed_at": null,
@@ -12962,11 +13130,11 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -12978,7 +13146,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-KORxqTjFoQ3EYym": {
       "emailed_at": null,
@@ -13078,11 +13246,11 @@
         "neighborhood": "Fort Mason",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -13094,7 +13262,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-17T02:43:38.056079+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-KUnKscmSWrnnzUQ": {
       "emailed_at": null,
@@ -13110,7 +13278,7 @@
         "neighborhood": "Cathedral Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -13122,7 +13290,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-KVJYNSk3MpvHvOs": {
       "emailed_at": null,
@@ -13245,8 +13413,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "https://www.smartventuremedia.com\nJoin an intimate dinner in SF for venture-backed Series A-Series E companies' founders/CTOs and selected VCs in San Francisco, hosted by Grace Gong in partnership with HubSpot and Brex. This exclusive dinner event brings together selected Founders from the Venture with Grace community for meaningful connections and strategic conversations over dinner.\nCEO CLUB by Venture with Grace\nA private community of Silicon Valley's sharpest founders, C-suite execs from Big Tech, and top-tier VCs\u2014in one room. Curated conversations that cut through the noise. This isn't networking. It's where you find your next investor, close your next hire, or discover the deal everyone else will hear about in three months.\nPartner:\nHubSpot\nBrex\nYour Host\nGrace Gong\nGrace hosts Smart Venture Podcast and Venture with Grace. Her podcasts have featured high-profile guests such as C-level executives and VPs from companies like Google, Meta, Amazon, Microsoft, Instagram, DoorDash, Pinterest, Cisco, Salesforce, NVIDIA, Snowflake and more. Additionally, she has interviewed Managing Partners from top funds, many of whom have appeared on the Forbes Midas List, as well as unicorn founders from companies like Craigslist, Square, Loom, and Glean. Grace regularly posts about technology, venture capital, and entrepreneurship and has been recognized as a LinkedIn Top Voice in Finance. She is also a #1 Bestselling author in the venture capital category on Amazon New Release. Before her media ventures, she worked in venture capital and private equity. Connect with her on LinkedIn @GraceGong.\n\u200b\u200b\u200b\u200b\u200b\u200b\u200bAbout Our Partner\nHubSpot is a leading agentic customer platform that provides software and support to help businesses grow better. Our platform includes marketing, sales, service, and website management products that start free and scale to meet our customers\u2019 needs at any stage of growth. Today, thousands of customers around the world use our powerful and easy-to-use tools and integrations to attract, engage, and delight customers.  HubSpot's award-winning culture has been recognized by Glassdoor, Great Place to Work, Comparably, Fortune, Entrepreneur, Inc., and more. We build connections, careers, and employee growth by creating a workplace that values flexibility, autonomy, and transparency. You can learn more about our commitment to creating an inclusive and diverse workplace in the HubSpot Culture Code.  HubSpot is a flexible company with employees working fully remotely, from an office, or a mix of the two. We are headquartered in Cambridge, MA with offices in Amsterdam, Berlin, Bogota, Dublin, Ghent, London, Madrid, Paris, San Francisco, Singapore, Sydney, Tokyo and Toronto.\nBrex is the intelligent finance platform that gives founders the edge they deserve by enabling them to eliminate manual work and do more with less. One account to earn yield, invoice, and pay bills. Corporate cards with higher limits, exclusive rewards, and expense reports that do themselves. And a team of dedicated specialists who actually understand what your startup needs. Thousands of companies, including 1 in 3 US startups, run on Brex.\nSmart Venture Media Leading media company in the VC and startup space. Home to Smart Venture Podcast, Venture with Grace, and Smart AI Leadership Summit, a premier AI summit in San Francisco that featured partners from A16z, Insight Partners, IVP, among other top VC funds, and unicorn founders in the AI space. Also home to the Smart AI 100 List and Summit, a curated ranking of the top 100 early-stage AI startups (top 0.43% of 23,250+ seed and Series A companies) backed by insights from over 100 top VCs managing $230B+ in capital and enhanced with proprietary CB Insights data. Speakers at the Summit including President of Cisco, CRO of Nebius, VP of Microsoft, SVP of Vercel, top VCs from Bessemer, Index, Coatue, Pear among others. Our mission is to bridge the gap between emerging AI startups and the capital, customers, and community they need to scale through data-driven analysis, exclusive invite-only events, and authentic storytelling that reflects the real conversations happening in Silicon Valley.\n\ud83c\udf99\ufe0f Smart Venture Podcast\n\ud83c\udf4e Apple Podcasts \u2192 http://apple.co/3d6bGea\n\ud83c\udfa4 Spotify \u2192 http://bit.ly/gracegong\n\ud83d\udcbb Website \u2192 https://www.smartventuremedia.com/\n\ud83c\udf7f YouTube \u2192 https://bit.ly/gracegongyoutube\n\ud83d\udcf0 Newsletter \u2192 https://bit.ly/421p8tJ\n\ud83c\udfa5 Venture with Grace (LinkedIn Live Show)\n\ud83c\udf4e Apple Podcasts \u2192 https://bit.ly/4bTCwpD\n\ud83c\udfa4 Spotify \u2192 https://open.spotify.com/show/2izE5iSowQhKH2wwshpnCC\n\ud83c\udf7f YouTube \u2192 https://bit.ly/3uXthnv\n\ud83d\udcf1 Follow Grace Gong\n\ud83d\udc4f LinkedIn \u2192 http://bit.ly/3Xs8GQP\n\u2764\ufe0f Instagram \u2192 http://bit.ly/3kfBWMs\n\ud83d\udca1 Twitter/X \u2192 http://bit.ly/3GwyeWc\n\ud83d\udd25 TikTok \u2192 http://bit.ly/3IMfbK9\nWe'll be filming the event for social media content. By signing up, you're giving us permission to include you in photos and videos.\nBy registering for this event, your contact info may be shared with event sponsors.\nSmart Venture Media and their sponsors may use the information you provide to contact you about their relevant content, products, and services.",
+        "description_status": "content",
         "end": "2026-12-03T04:30:00+00:00",
         "id": "evt-KiplU90gasCHI15",
         "latitude": 37.796306722660795,
@@ -13254,7 +13422,7 @@
         "neighborhood": "Union Street",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -13266,7 +13434,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Kjso6Uy2eZw0kIy": {
       "emailed_at": null,
@@ -13678,7 +13846,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -13690,7 +13858,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Lbh2WZmJjGZDTan": {
       "emailed_at": null,
@@ -13766,7 +13934,7 @@
         "neighborhood": "Centennial",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -13778,7 +13946,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-LikD6cvlSGQnW4k": {
       "emailed_at": null,
@@ -13794,7 +13962,7 @@
         "neighborhood": "Downtown Oakland",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -13806,15 +13974,15 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-LkMOYNc3HGFY3ry": {
       "emailed_at": null,
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "You\u2019ve probably thought about it. Maybe after a family member\u2019s hospital stay, or a conversation with a friend who\u2019s a nurse. Healthcare feels like the place your skills could matter most.Then the doubts kick in. I don\u2019t know medicine. It\u2019s all legacy systems and red tape. I\u2019d be starting over.Come spend an evening getting honest answers to the questions you\u2019ve been asking yourself:\u2022 What does it take to build AI that\u2019s actually deployed, used, and changes patient outcomes?\u2022 Will I ever see the difference my code makes for a patient?\u2022 Do I need to know medicine?\u2022 Is it really all legacy systems and red tape?\u2022 What\u2019s actually changed, and why now?\u2022 What does a normal week look like?\u2022 How do I make the move without starting over?Tamir Shklaz, CTO of Healthleap, will sit down with Dr. Rick Riggs, who spent 28 years at Cedars-Sinai, most recently as Chief Medical Officer.Wed, Dec 2 \u00b7 Jackson Square, San Francisco\nDrinks, food, and a fireside chat. Registration needs approval; we\u2019ll share the address once you\u2019re in.",
+        "description_status": "content",
         "end": "2026-12-03T04:00:00+00:00",
         "id": "evt-LkMOYNc3HGFY3ry",
         "latitude": 37.796630121982076,
@@ -13822,7 +13990,7 @@
         "neighborhood": "North Beach",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -13834,7 +14002,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-LonNM7z9HAeCY97": {
       "emailed_at": null,
@@ -14018,7 +14186,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -14030,7 +14198,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-MLEmingYd29A48F": {
       "emailed_at": null,
@@ -14046,7 +14214,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -14058,7 +14226,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-MNib3No1AZHUdUC": {
       "emailed_at": null,
@@ -14186,8 +14354,12 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
+          },
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "tech"
           }
         ],
         "source_timezone": "America/Los_Angeles",
@@ -14198,7 +14370,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-MVmb4ZrULijvV6p": {
       "emailed_at": null,
@@ -14214,11 +14386,11 @@
         "neighborhood": "Showplace Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -14230,7 +14402,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-MXmjCA90jWBTPGq": {
       "emailed_at": null,
@@ -14390,7 +14562,7 @@
         "neighborhood": "Lower Haight",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -14402,7 +14574,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-N4omfRBttCn6U0m": {
       "emailed_at": null,
@@ -14614,7 +14786,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -14626,7 +14798,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-NSfQEfRXkEYHWCN": {
       "emailed_at": null,
@@ -14670,7 +14842,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -14682,7 +14854,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-17T02:43:38.056079+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-NY9FINWeDSZkZBp": {
       "emailed_at": null,
@@ -15046,7 +15218,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -15058,7 +15230,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-OeZGyzNfiQwZCg5": {
       "emailed_at": null,
@@ -15442,7 +15614,7 @@
         "neighborhood": "Marina District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -15454,7 +15626,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-10-29T20:18:32.374695+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-PKOnarzdYJYlNCI": {
       "emailed_at": null,
@@ -15498,7 +15670,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -15510,7 +15682,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Pel78llGQ77j75u": {
       "emailed_at": null,
@@ -15758,13 +15930,13 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
         "source_timezone": "America/Los_Angeles",
         "start": "2026-12-01T03:00:00+00:00",
-        "title": "OpenAI Student Collective Workshop: Build and Test an AI Mission Planner",
+        "title": "OpenAI Student Collective Workshop",
         "url": "https://luma.com/5nyl4okf",
         "venue": "The Gateway",
         "warnings": [
@@ -15772,7 +15944,7 @@
         ]
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Q5i20w7I7fAlKk2": {
       "emailed_at": null,
@@ -15932,7 +16104,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -15944,7 +16116,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-QKndPqKBqEdCbDS": {
       "emailed_at": null,
@@ -16192,7 +16364,7 @@
         "neighborhood": "Embarcadero",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -16204,7 +16376,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-19T01:35:51.120673+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-QZw3Pc4BXPkrnNJ": {
       "emailed_at": null,
@@ -16522,6 +16694,34 @@
       "first_seen_at": "2026-11-18T01:58:56.367840+00:00",
       "last_seen_at": "2026-11-19T01:35:51.120673+00:00"
     },
+    "evt-R2PxBDXdE2sk0QA": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "San Francisco",
+        "description": null,
+        "description_status": "not_fetched",
+        "end": "2026-12-03T03:00:00+00:00",
+        "id": "evt-R2PxBDXdE2sk0QA",
+        "latitude": 37.780274999999996,
+        "longitude": -122.403731,
+        "neighborhood": "SoMa",
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "ai"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-03T02:00:00+00:00",
+        "title": "Grok Bot Meetup + Smoothies",
+        "url": "https://luma.com/1zt9g0gf",
+        "venue": "Clayton Farms Salads",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
+    },
     "evt-R8n6TcnDaKWI5Rt": {
       "emailed_at": null,
       "event": {
@@ -16648,7 +16848,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -16660,7 +16860,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-28T02:25:57.085510+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-RLTg6uUgjMlouhS": {
       "emailed_at": null,
@@ -17244,7 +17444,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -17256,7 +17456,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-SL246iGbDz5rjpP": {
       "emailed_at": null,
@@ -17468,7 +17668,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -17480,7 +17680,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Sx0rHhE1z6AH0X4": {
       "emailed_at": null,
@@ -17608,7 +17808,7 @@
         "neighborhood": "China Basin",
         "provenance": [
           {
-            "collected_at": "2026-11-27T02:35:30.962837+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -17620,7 +17820,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-27T02:35:37.039811+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-TFp66uYbi2ObM9Y": {
       "emailed_at": null,
@@ -17982,7 +18182,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -17994,7 +18194,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-TfjV3owNgJlVSCU": {
       "emailed_at": null,
@@ -18066,7 +18266,7 @@
         "neighborhood": "Rincon Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -18078,7 +18278,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Tx7qWXCVa93GdAm": {
       "emailed_at": null,
@@ -18322,7 +18522,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -18334,7 +18534,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-UUeeG9Z5sZTGqxJ": {
       "emailed_at": null,
@@ -18742,11 +18942,11 @@
         "neighborhood": "Dogpatch",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -18758,7 +18958,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-VHQbxF7BEioUjKD": {
       "emailed_at": "2026-10-31T23:15:02.471442+00:00",
@@ -18871,6 +19071,34 @@
       },
       "first_seen_at": "2026-11-08T23:21:28.803301+00:00",
       "last_seen_at": "2026-11-12T01:45:26.622004+00:00"
+    },
+    "evt-VNLz8V1xqBUApGh": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "San Francisco",
+        "description": null,
+        "description_status": "not_fetched",
+        "end": "2026-12-04T04:00:00+00:00",
+        "id": "evt-VNLz8V1xqBUApGh",
+        "latitude": 37.75844907790515,
+        "longitude": -122.41259779852268,
+        "neighborhood": "Mission District",
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "tech"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-04T02:00:00+00:00",
+        "title": "RL & Data Meetup #2",
+        "url": "https://luma.com/kdoeqjc2",
+        "venue": null,
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-VSpepDEKEYIrUlo": {
       "emailed_at": null,
@@ -19172,7 +19400,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -19184,7 +19412,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-28T02:25:57.085510+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-VmbDMzQKcut65hb": {
       "emailed_at": "2026-10-30T19:56:08.077641+00:00",
@@ -20052,7 +20280,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -20064,7 +20292,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-WqoIJHLIM6zCgxs": {
       "emailed_at": null,
@@ -20164,7 +20392,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -20176,15 +20404,15 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-X5oTseLJPYgBW2d": {
       "emailed_at": null,
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Join us for a cozy RL demo night where researchers, creatives, and builders share personal projects exploring what they can teach a model with Trajectory.\nLearning how to code gave us a new way to bring our ideas to life. The next era will give us the tools to shape what models learn.5:30PM: Doors open + open gallery6:00PM: Demos begin, each followed by a short Q&A\nWe'll have refreshments all night, plus limited-edition Trajectory merch you can\u2019t get anywhere else.\nWant to share a project? Apply here, and we\u2019ll reach out to learn more and get you set up with credits to train your model. No RL experience needed!Big thank you to BCV for partnering!",
+        "description_status": "content",
         "end": "2026-12-03T04:00:00+00:00",
         "id": "evt-X5oTseLJPYgBW2d",
         "latitude": 37.79785417815611,
@@ -20192,7 +20420,7 @@
         "neighborhood": "Jackson Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -20204,7 +20432,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-X66paxtjiq0ilYU": {
       "emailed_at": null,
@@ -21164,7 +21392,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -21176,7 +21404,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Yrh6dxC7Rf1QFoY": {
       "emailed_at": null,
@@ -21452,7 +21680,7 @@
         "neighborhood": "Northside",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -21464,7 +21692,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-ZQh0Kqcg3FTR0Ek": {
       "emailed_at": null,
@@ -21613,8 +21841,8 @@
       "event": {
         "availability": "waitlist",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Let's hang!\nAs a founder, going through the fundraising process can be incredibly frustrating. \u200b\u200bIt takes an amazing amount of time and effort to convince an investor to agree to talk to you.\nAnd then, once you pitch your company, sometimes the investor never gets back to you. \u200b\u200bOr if they do get back to you, oftentimes their rejection doesn't explain WHY they're not interested.\nAll this can leave an entrepreneur feeling frustrated, dejected, and unsure of what can be done to improve in the future. \u200b\u200bWe think this stinks.\nThat's why, on December 2, we're hosting a live pitch event for founders. And it's FREE to attend.\nHere's how it'll work:\nRSVP to the event and submit your pitch deck.\nUp to 6 founders will be picked and have 2.5 minutes to pitch a panel of investors from Hustle Fund's Angel Squad.\nThe investors will ask follow-up questions and offer feedback to the founders.... just like in a real VC meeting!\nBy the end of this event, you'll have a deeper understanding of why investors decide to invest in a company (or not). And the winner takes home a prize\nWe'll leave some time at the end of the event for your questions... so come curious!\nWho should come?\nWe designed this event for founders and investors.\nIf you're a founder looking to get feedback on your pitch, you'll love this. If you're a founder just\u00a0looking to learn from other founders, we invite you to register without submitting your deck, and come enjoy the show! We promise you'll get some big takeaways.\nIf you're an investor looking to meet more founders, or just hoping to learn more about how to evaluate companies, you'll also get a lot out of Batter Up!\n\ud83d\udea8Take Note\nThis is an in-person event. There is no virtual option. You must be present, in-person, to be eligible to pitch.\nApplications to pitch will close a few weeks before the event.  If you have not submitted your deck by then, you will not be able to pitch.\nPlease be ready with your pitch in case you are selected.\n\u200bThe Schedule\n5pm: Get here, eat pizza, make friends\n5:30-6:15pm: Batter Up! \u2013 Pitches from a few founders and investor panel feedback\n6:30pm: Finish the pizza, make more friends, say goodbye\nWho's behind this?\nLearn more about Wefunder.\nSupported by Singapore Global Network (SGN), a division under Singapore Economic Development Board (EDB). Join SGN to become a member of our global network of professionals and friends with Singapore at its heart. Learn more at www.singaporeglobalnetwork.gov.sg.\nHustle Fund is an early stage venture firm that believes great founders can look like anyone and come from anywhere. We invest in startups all over the world and we'd love to see what you're building. Learn more about us.\nAngel Squad was created by Hustle Fund for you to Learn, Invest and Network! The impact of the Squad is huge - 1500+ Angels, investing over $23M in 65+ companies. At this event in SF, you will have the opportunity to attend an IRL pitch event! Learn more about the Squad.",
+        "description_status": "content",
         "end": "2026-12-03T02:30:00+00:00",
         "id": "evt-ZgpGoBWDGIdR6kV",
         "latitude": 37.76720645054898,
@@ -21622,11 +21850,11 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -21638,7 +21866,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-14T23:33:40.266616+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-Zj5VcU7jmYrZXyc": {
       "emailed_at": null,
@@ -21890,7 +22118,7 @@
         "neighborhood": "Downtown Berkeley",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -21902,7 +22130,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-a6YCiIn7yrCo6AV": {
       "emailed_at": null,
@@ -22701,8 +22929,8 @@
       "event": {
         "availability": "waitlist",
         "city": "Palo Alto",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Silicon Valley AI Native Founders & Funders Holiday Celebration\nJoin us for a festive evening bringing together the Japan\u2013Silicon Valley innovation community for a recap of the year!\nAs we wrap up 2026, we invite founders, investors, corporate leaders, and ecosystem partners to reconnect, celebrate shared accomplishments, and build new relationships.\nEnjoy an evening of networking, holiday cheer, and great company as we celebrate the partnerships and friendships that connect our communities.\n----\nInterested in getting involved with our community? Explore opportunities to collaborate, contribute, and connect with founders, investors, and industry leaders.\nVolunteers: Seeking young people interested in venture capital and entrepreneurship to help with check-in, setup, and cleanup.\nSponsors: Seeking partners to support innovation and connect with founders, investors, and industry leaders.\nVenture-Backed Startups: Seeking startups to showcase their innovations and pitch to investors and corporate partners.\nSpeakers: Seeking industry leaders, investors, and entrepreneurs to share insights and expertise.\nEmail info@onsen.vc.\nOnsen Global is a Silicon Valley based venture platform that works with family offices, corporates, and institutional LPs on capital deployment, fund-of-funds strategies, new venture creation, and AI-native venture building.\nJETRO, or the Japan External Trade Organization, is a government-related organization that works to promote mutual trade and investment between Japan and the rest of the world. In Silicon Valley, JETRO\u2019s primary focus is supporting Japanese startups in expanding globally while also assisting U.S. startups in entering and growing their business and investment activities in Japan.\nBy Registering for this event, you consent to the sharing of your contact information with the event organizers and Japan Innovation Campus for administrative and communication purposes. Your information will be handled in accordance with our privacy policy. Additionally, you also agree that JETRO and all affiliated organizations reserve the right to take photos and video recordings during the event. These may be used for promotion purposes, including social media, websites, and other marketing channels. If you have any questions or concerns about the use of your contact information and/or do not with to be photographed or recorded, please inform the event staff upon arrival, and contact us at sfc_staff19@jetro.go.jp. Thank you for your understanding and cooperation.",
+        "description_status": "content",
         "end": "2026-12-03T03:30:00+00:00",
         "id": "evt-bTKxUz0cxEAiTte",
         "latitude": 37.44335346062335,
@@ -22710,7 +22938,7 @@
         "neighborhood": "University South",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -22722,7 +22950,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-bU5NMSD3R1ORnSh": {
       "emailed_at": null,
@@ -22738,7 +22966,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -22750,7 +22978,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-bVb1xP8LDm3kuLM": {
       "emailed_at": null,
@@ -23193,12 +23421,12 @@
         "description_status": "content",
         "end": "2026-12-02T04:00:00+00:00",
         "id": "evt-cMYaXzHdZfsxs0C",
-        "latitude": 37.4280521,
-        "longitude": -122.1611732,
+        "latitude": 37.4269787,
+        "longitude": -122.15710770000001,
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -23206,11 +23434,11 @@
         "start": "2026-12-02T01:00:00+00:00",
         "title": "Fortitude Ventures \u00d7 Stanford: From Campus to Company",
         "url": "https://luma.com/4qd9yxhi",
-        "venue": "Stanford Graduate School of Business",
+        "venue": "EVGR, Building C",
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-cOnHXGBtOQn276V": {
       "emailed_at": null,
@@ -23338,7 +23566,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -23350,7 +23578,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-coZCsJMHgx5osX8": {
       "emailed_at": "2026-10-31T23:15:02.471442+00:00",
@@ -24002,7 +24230,7 @@
         "neighborhood": "Downtown North",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -24014,7 +24242,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-19T01:35:51.120673+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-e9cHFvY3I25nK9n": {
       "emailed_at": null,
@@ -24058,7 +24286,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -24070,7 +24298,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-eC5NvsQAldt7Uw0": {
       "emailed_at": null,
@@ -24814,7 +25042,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -24826,7 +25054,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-23T00:33:49.141042+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-fRUv1xnXNEtPbae": {
       "emailed_at": null,
@@ -24870,7 +25098,7 @@
         "neighborhood": "Northern Waterfront",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -24882,7 +25110,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-fXGYBirK1X1rb6h": {
       "emailed_at": null,
@@ -25597,8 +25825,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Why are the best AI engineers ignoring the world\u2019s largest asset class?\nResidential real estate is worth trillions of dollars. It still runs on 3,000+ county record systems, 250,000+ HOAs, 70,000+ utilities, and tens of thousands of portals that were never built to talk to each other. The same home can have a different square footage depending on which source you ask.\nMost AI talent is building the 40th coding agent. We think the bigger opportunity is in the physical world, where the data is messy, the stakes are real, and agents finally work well enough to take it on.\nCome spend an evening at our office and see what that work actually looks like.\nThe program\n5:30: Doors open, food and drinks\n6:00: The contrarian case for real estate, with Dod Fraser, CEO and co-founder. Dod was President of Opendoor for nine years. He\u2019ll explain why he thinks real estate is the most underrated problem in AI right now, and where most people get it wrong.\n6:20: Agentic real estate comps, with Kyle Stewart-Frantz, Applied AI Engineer. How do you price and reprice thousands of homes at scale while respecting each customer's preferences? And how do you build tools operators actually trust?\n6:20: Agents across 25,000+ HOA portals, with Noam Siegel, Applied AI Engineer. Every portal has its own logins, layouts, and limits. Noam will show how our agents learn a portal's workflow once and then rerun it cheaply every day, plus what broke along the way and what's still unsolved.\n7:00: Open Q&A. Bring your hardest questions and push back.\n7:15\u20138:00: Hang out with the team\nWho should be in the room\nAI and software engineers building with LLMs and agents\nPeople who want to work on hard real-world data problems, not another wrapper\nAnyone curious why a former Opendoor president is betting on AI here\nCome ready to\nLook at a real production problem, including the parts that still break\nArgue about where agents actually hold up in the real world\nMeet the people building Mainstay in SF\nAbout Mainstay\nMainstay builds the intelligence layer for residential real estate. It connects the data, decisions, and execution behind buying, owning, and selling homes. So far it has facilitated $12B+ in transactions and run 2M+ automated workflows, and it works with 95% of the 60 largest residential real estate investors. The team is backed by Khosla Ventures.\nWe're hiring in SF. If something tonight clicks, come talk to us. If not, enjoy the food and the conversation.\nRegistration is approval-only and space is limited.",
+        "description_status": "content",
         "end": "2026-12-03T04:00:00+00:00",
         "id": "evt-gsOoBQC02egju4e",
         "latitude": 37.79070566978887,
@@ -25606,7 +25834,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -25618,7 +25846,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-gvHts6O39FxktUO": {
       "emailed_at": null,
@@ -25718,7 +25946,7 @@
         "neighborhood": "Rockridge",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -25730,7 +25958,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-17T02:43:38.056079+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-h5XMAGlBVfFlhqX": {
       "emailed_at": null,
@@ -25793,8 +26021,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "An evening for HBCU founders, investors, and alumni building in the Bay Area.\nJoin Yatts and MaC Venture Capital for a relaxed, intentional happy hour at Meski's private lounge in Lower Nob Hill.\nExpect hosted hors d'oeuvres and cocktails, and real conversations about what everyone is building and backing.\nWhether you're raising, investing, hiring, or you're in big tech and thinking about making the leap to founder, come meet the people doing the work.\nRep your school. HBCU merch encouraged.\nWednesday, December 2 \u2022 5:30 to 7:30 PM (address shared on RSVP)\nPresented with Rho. Space is limited to 50, so RSVP to hold your spot.",
+        "description_status": "content",
         "end": "2026-12-03T03:30:00+00:00",
         "id": "evt-hJw6fqtawPwXGLm",
         "latitude": 37.78912937583591,
@@ -25802,7 +26030,7 @@
         "neighborhood": "Lower Nob Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -25814,7 +26042,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-hQt6Gz2T65nAUam": {
       "emailed_at": null,
@@ -26282,7 +26510,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -26294,7 +26522,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-iRBCAtNA9HL5bFk": {
       "emailed_at": null,
@@ -26402,11 +26630,11 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -26418,7 +26646,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-iZdCccuNm00nDjC": {
       "emailed_at": null,
@@ -26578,7 +26806,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -26590,7 +26818,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-iwF34evf1H9yIPr": {
       "emailed_at": "2026-10-29T20:30:03.779449+00:00",
@@ -26746,7 +26974,7 @@
         "neighborhood": "Main Post",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -26758,7 +26986,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-jABYvQBUrGAw4QQ": {
       "emailed_at": null,
@@ -26774,7 +27002,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -26786,7 +27014,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-jC9E0eRqMWmeKgm": {
       "emailed_at": null,
@@ -26976,7 +27204,7 @@
         "neighborhood": "Downtown North",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -26988,7 +27216,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-jPMA8vt2Ri8vxWF": {
       "emailed_at": null,
@@ -27313,7 +27541,7 @@
     "evt-jmozoTLBCGzIz2Z": {
       "emailed_at": null,
       "event": {
-        "availability": "available",
+        "availability": "waitlist",
         "city": "San Francisco",
         "description": null,
         "description_status": "not_fetched",
@@ -27324,7 +27552,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -27336,7 +27564,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-jvWejxNY7Gcx12u": {
       "emailed_at": null,
@@ -27436,7 +27664,7 @@
         "neighborhood": "Hayes Valley",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -27448,7 +27676,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-k7MwE4Y1qaSPC7r": {
       "emailed_at": null,
@@ -27716,11 +27944,11 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -27732,7 +27960,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-l22zbZz2d6TouHw": {
       "emailed_at": null,
@@ -27862,7 +28090,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -27874,7 +28102,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-19T01:35:51.120673+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-lP2QqNvYylg1DHb": {
       "emailed_at": null,
@@ -28290,7 +28518,7 @@
         "neighborhood": "Lower Nob Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -28302,7 +28530,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-m1mAFUNIuMg0lma": {
       "emailed_at": null,
@@ -28406,11 +28634,11 @@
         "neighborhood": "Bernal Heights",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -28422,7 +28650,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-14T23:33:40.266616+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-mCikoYkSwdJYT0x": {
       "emailed_at": null,
@@ -28814,7 +29042,7 @@
         "neighborhood": "Downtown Oakland",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -28826,7 +29054,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-mfRDGlqRZf1z2TE": {
       "emailed_at": null,
@@ -28982,7 +29210,7 @@
         "neighborhood": "Yerba Buena",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -28994,7 +29222,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-17T02:43:38.056079+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-msWzgimkdS3XZiR": {
       "emailed_at": null,
@@ -29522,7 +29750,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -29534,7 +29762,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-nnWVdFPYAspWioI": {
       "emailed_at": null,
@@ -29694,7 +29922,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -29706,7 +29934,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-nxPJKE7OdQywqXP": {
       "emailed_at": null,
@@ -29750,7 +29978,7 @@
         "neighborhood": "Embarcadero",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -29762,7 +29990,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-10-29T20:18:32.374695+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-o26q5BjLye42UHt": {
       "emailed_at": null,
@@ -29778,7 +30006,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -29790,7 +30018,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-o2E67E8X8Ll3qOJ": {
       "emailed_at": null,
@@ -29806,7 +30034,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -29818,7 +30046,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-o38p0mgHg8u46ax": {
       "emailed_at": null,
@@ -29862,7 +30090,7 @@
         "neighborhood": "Mosswood",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -29874,7 +30102,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-28T02:25:57.085510+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-o82p1QgIguui8p3": {
       "emailed_at": null,
@@ -29946,7 +30174,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -29958,7 +30186,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-oFITptjVvFjKbTj": {
       "emailed_at": null,
@@ -30030,7 +30258,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -30042,7 +30270,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-oJAExRF4EDBWbuN": {
       "emailed_at": null,
@@ -30174,7 +30402,7 @@
         "neighborhood": "Alamo Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -30186,7 +30414,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-obwc35wFvlMM4q2": {
       "emailed_at": null,
@@ -30538,7 +30766,7 @@
         "neighborhood": "Mission District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -30550,7 +30778,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-pI6HKw5iKXdULZn": {
       "emailed_at": null,
@@ -30594,7 +30822,11 @@
         "neighborhood": "China Basin",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "ai"
+          },
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -30606,7 +30838,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-pSHuGGO6H9yrGaQ": {
       "emailed_at": null,
@@ -30902,7 +31134,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -30914,7 +31146,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-qKSWovO6xGMMfAf": {
       "emailed_at": null,
@@ -30986,7 +31218,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -30998,7 +31230,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-qXSfj7BxYg5O98u": {
       "emailed_at": null,
@@ -31070,7 +31302,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -31082,7 +31314,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-24T04:32:54.058104+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-qkpwgNnLnnkspap": {
       "emailed_at": null,
@@ -31186,7 +31418,7 @@
         "neighborhood": "Downtown North",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -31198,7 +31430,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-qpd3cSqXjrh4Q7x": {
       "emailed_at": null,
@@ -31412,7 +31644,7 @@
         "neighborhood": "Embarcadero",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -31424,7 +31656,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-rADaFdo6rAEJPh6": {
       "emailed_at": null,
@@ -31524,24 +31756,24 @@
         "neighborhood": "The East Side",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
-            "source": "tech"
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "sf"
           }
         ],
         "source_timezone": "America/Los_Angeles",
         "start": "2026-12-02T00:30:00+00:00",
-        "title": "Black Friday Cyber Monday - Wrap Party",
-        "url": "https://luma.com/7z2gaqd8",
+        "title": "Black Friday Cyber Monday Wrap Party",
+        "url": "https://luma.com/stripe-bfcm-wrap-party",
         "venue": null,
         "warnings": []
       },
       "first_seen_at": "2026-11-28T02:25:57.085510+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-rGoxcxRUwVLpCGZ": {
       "emailed_at": null,
       "event": {
-        "availability": "available",
+        "availability": "waitlist",
         "city": "San Francisco",
         "description": null,
         "description_status": "not_fetched",
@@ -31552,7 +31784,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -31564,7 +31796,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-rHsW01TbVlWcu5h": {
       "emailed_at": null,
@@ -32552,7 +32784,7 @@
         "neighborhood": "Alamo Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -32564,7 +32796,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-tBYERGXXFIbFuUR": {
       "emailed_at": null,
@@ -32664,7 +32896,7 @@
         "neighborhood": "Civic Center",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -32676,7 +32908,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-tFPO81XTlkhcFfu": {
       "emailed_at": null,
@@ -33199,12 +33431,12 @@
         "description_status": "content",
         "end": "2026-11-29T05:00:00+00:00",
         "id": "evt-u6rMxDS3CSKGUom",
-        "latitude": 37.7575115,
-        "longitude": -122.39487599999998,
+        "latitude": 37.75808581840091,
+        "longitude": -122.39715095940994,
         "neighborhood": "Potrero Hill",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -33212,11 +33444,11 @@
         "start": "2026-11-29T02:00:00+00:00",
         "title": "Vexo - Friends Giving :)",
         "url": "https://luma.com/v1tfiu6f",
-        "venue": "1395 22nd St",
+        "venue": null,
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-u7jBBIUHDHGHxLk": {
       "emailed_at": null,
@@ -33432,11 +33664,11 @@
         "neighborhood": "Presidio Heights",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -33448,7 +33680,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-uPQBg1VHy3N2xyg": {
       "emailed_at": null,
@@ -33483,8 +33715,8 @@
       "event": {
         "availability": "available",
         "city": "San Francisco",
-        "description": null,
-        "description_status": "not_fetched",
+        "description": "Join the Omarchy meetup in San Francisco\n\u2022 Food + Drinks \u2022 Tech Talk\u2022 Community Demos\u2022 Chat\nWe meet in San Francisco to talk Omarchy, Linux, and open source, and to connect with people who think Linux can be fun, beautiful, and actually good with agents.\nBring your laptop and show what you\u2019ve built with Omarchy. Share themes, plugins, workflows, agents, hardware, and hacks. Or just come hang out and get inspired by how other people have made Linux theirs.\nCommunity-run. Free and open to everyone. Room capacity is the only limit. Not an official Omarchy or Omacom Foundation event.\nInterested in Speaking? @stevederico https://x.com/stevedericoOmarchy: https://omarchy.org Meetups Calendar: https://omarchy.org/meetupsSupport Us: https://omarchysf.com",
+        "description_status": "content",
         "end": "2026-12-03T04:00:00+00:00",
         "id": "evt-uPsBGIfECd9kXxV",
         "latitude": 37.7803014,
@@ -33492,11 +33724,11 @@
         "neighborhood": "South Beach",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           },
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -33508,7 +33740,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-14T23:33:40.266616+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-uPyKWFlLAQSJ5pY": {
       "emailed_at": null,
@@ -34424,7 +34656,7 @@
         "neighborhood": null,
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -34436,7 +34668,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-vhlRcNPIiV0eiiU": {
       "emailed_at": null,
@@ -34452,7 +34684,7 @@
         "neighborhood": "Financial District",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -34464,7 +34696,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-vhoKbR2YTXUqTkk": {
       "emailed_at": null,
@@ -34564,7 +34796,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -34576,7 +34808,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-wDAxTKFoPcgEDBq": {
       "emailed_at": null,
@@ -35136,7 +35368,7 @@
         "neighborhood": "Japantown",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -35148,7 +35380,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-xAIJOMm6sOxtTxL": {
       "emailed_at": null,
@@ -35276,7 +35508,7 @@
         "neighborhood": "Rockridge",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -35288,7 +35520,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-xNEF0W8IUszXwv8": {
       "emailed_at": "2026-11-01T23:18:15.839546+00:00",
@@ -35360,7 +35592,7 @@
         "neighborhood": "Midtown",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -35372,7 +35604,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-xUrjoCM0SBYkDjy": {
       "emailed_at": null,
@@ -35420,7 +35652,7 @@
         "neighborhood": "SoMa",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -35432,7 +35664,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-27T02:35:37.039811+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-xagXIP2ZiZFrSBP": {
       "emailed_at": null,
@@ -35461,6 +35693,34 @@
       },
       "first_seen_at": "2026-11-14T23:33:40.266616+00:00",
       "last_seen_at": "2026-11-18T01:58:56.367840+00:00"
+    },
+    "evt-xcpZpxVHUHzR45k": {
+      "emailed_at": null,
+      "event": {
+        "availability": "available",
+        "city": "San Francisco",
+        "description": null,
+        "description_status": "not_fetched",
+        "end": "2026-12-04T05:00:00+00:00",
+        "id": "evt-xcpZpxVHUHzR45k",
+        "latitude": 37.7819145,
+        "longitude": -122.39486069999998,
+        "neighborhood": "China Basin",
+        "provenance": [
+          {
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
+            "source": "tech"
+          }
+        ],
+        "source_timezone": "America/Los_Angeles",
+        "start": "2026-12-04T02:00:00+00:00",
+        "title": "Central & Eastern European Founders Night, powered by Inovo VC",
+        "url": "https://luma.com/jalkyu7a",
+        "venue": "European Startup Embassy",
+        "warnings": []
+      },
+      "first_seen_at": "2026-11-29T00:59:20.039103+00:00",
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-xfB6nM4eQSmquFZ": {
       "emailed_at": null,
@@ -35622,7 +35882,7 @@
         "neighborhood": "Centennial",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -35634,7 +35894,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-25T03:16:28.271886+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-y0GTlWeAEifRgr5": {
       "emailed_at": null,
@@ -35762,7 +36022,7 @@
         "neighborhood": "Downtown Berkeley",
         "provenance": [
           {
-            "collected_at": "2026-11-27T02:35:30.962837+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "ai"
           }
         ],
@@ -35774,7 +36034,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-26T02:35:17.310391+00:00",
-      "last_seen_at": "2026-11-27T02:35:37.039811+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-yEznxdHxDK7Se14": {
       "emailed_at": null,
@@ -35882,7 +36142,7 @@
         "neighborhood": "Union Square",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "sf"
           }
         ],
@@ -35894,7 +36154,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-22T00:00:42.281701+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-yVCXrtLrAPGiuVg": {
       "emailed_at": null,
@@ -35910,7 +36170,7 @@
         "neighborhood": "Downtown",
         "provenance": [
           {
-            "collected_at": "2026-11-28T02:25:50.616759+00:00",
+            "collected_at": "2026-11-29T00:59:16.541850+00:00",
             "source": "tech"
           }
         ],
@@ -35922,7 +36182,7 @@
         "warnings": []
       },
       "first_seen_at": "2026-11-21T01:00:23.564468+00:00",
-      "last_seen_at": "2026-11-28T02:25:57.085510+00:00"
+      "last_seen_at": "2026-11-29T00:59:20.039103+00:00"
     },
     "evt-yVLI5ReYwtFrbgY": {
       "emailed_at": null,
